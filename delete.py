@@ -7,4 +7,4 @@ for x in a:
         pass
     else:
         b.append(x)
-print(b)g
+print(b)
