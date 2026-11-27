@@ -1,5 +1,5 @@
 class A:
-    def show(saf):
+    def show(safe):
         print("this is fun A")
 class B(A):
     pass
